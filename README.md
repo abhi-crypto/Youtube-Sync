@@ -1,14 +1,14 @@
 # 📊 Fabric & Power BI Video Dashboard
-> **Last Sync Date:** 2026-11-29 05:01:31 UTC
+> **Last Sync Date:** 2026-11-30 05:41:58 UTC
 
 | Thumbnail | Channel | Video Title |
 | :--- | :--- | :--- |
+| ![SQLBI](https://i.ytimg.com/vi/YXtMCkxvkb0/default.jpg) | **SQLBI** | [In some countries, it&#39;s already Cyber Monday.](https://www.youtube.com/watch?v=YXtMCkxvkb0) |
 | ![SQLBI](https://i.ytimg.com/vi/E5F569q45oc/default.jpg) | **SQLBI** | [It&#39;s Black Friday all over the world.](https://www.youtube.com/watch?v=E5F569q45oc) |
 | ![SQLBI](https://i.ytimg.com/vi/Ge-CVuCQG5M/default.jpg) | **SQLBI** | [It&#39;s already Friday in the Far East, and...](https://www.youtube.com/watch?v=Ge-CVuCQG5M) |
-| ![SQLBI](https://i.ytimg.com/vi/5m2GJYGqbjo/default.jpg) | **SQLBI** | [Why local models matter as token limits rise](https://www.youtube.com/watch?v=5m2GJYGqbjo) |
+| ![GuyInACube](https://i.ytimg.com/vi/ZA4Dhl1FgxE/default.jpg) | **GuyInACube** | [Still storing Power BI images in Blob Storage or SharePoint? There&#39;s a simpler way. 👀 #powerbi](https://www.youtube.com/watch?v=ZA4Dhl1FgxE) |
 | ![GuyInACube](https://i.ytimg.com/vi/beVv0q0ZSi8/default.jpg) | **GuyInACube** | [Can Direct Lake calculated columns behave like measures? Not exactly.](https://www.youtube.com/watch?v=beVv0q0ZSi8) |
 | ![GuyInACube](https://i.ytimg.com/vi/ueQxZXbuatU/default.jpg) | **GuyInACube** | [I watched Copilot catch its own Power BI mistake 👀](https://www.youtube.com/watch?v=ueQxZXbuatU) |
-| ![GuyInACube](https://i.ytimg.com/vi/_fIAhrVz3fs/default.jpg) | **GuyInACube** | [Your semantic layer is stuck in Power BI. Apache Ossie fixes that (mostly)](https://www.youtube.com/watch?v=_fIAhrVz3fs) |
 | ![MicrosoftFabric](https://i.ytimg.com/vi/MBBtmIDdNkE/default.jpg) | **MicrosoftFabric** | [SQLCon TV: Behind the Orders: How SAP Scales with Microsoft SQL](https://www.youtube.com/watch?v=MBBtmIDdNkE) |
 | ![MicrosoftFabric](https://i.ytimg.com/vi/wbBc17YjhjA/default.jpg) | **MicrosoftFabric** | [Efficiency at Scale: Gerflor’s Data Journey with Microsoft, Fivetran &amp; dbt](https://www.youtube.com/watch?v=wbBc17YjhjA) |
 | ![MicrosoftFabric](https://i.ytimg.com/vi/V96ZwVDar6w/default.jpg) | **MicrosoftFabric** | [Building an AI-Ready Manufacturing Foundation with Trusted Data](https://www.youtube.com/watch?v=V96ZwVDar6w) |
