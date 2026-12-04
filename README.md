@@ -1,5 +1,5 @@
 # 📊 Fabric & Power BI Video Dashboard
-> **Last Sync Date:** 2026-12-03 23:14:59 UTC
+> **Last Sync Date:** 2026-12-04 12:28:54 UTC
 
 | Thumbnail | Channel | Video Title |
 | :--- | :--- | :--- |
@@ -12,6 +12,6 @@
 | ![MicrosoftFabric](https://i.ytimg.com/vi/MBBtmIDdNkE/default.jpg) | **MicrosoftFabric** | [Making Data + AI Real: Stories from Customers and ISV Partners](https://www.youtube.com/watch?v=MBBtmIDdNkE) |
 | ![MicrosoftFabric](https://i.ytimg.com/vi/wbBc17YjhjA/default.jpg) | **MicrosoftFabric** | [Efficiency at Scale: Gerflor’s Data Journey with Microsoft, Fivetran &amp; dbt](https://www.youtube.com/watch?v=wbBc17YjhjA) |
 | ![MicrosoftFabric](https://i.ytimg.com/vi/V96ZwVDar6w/default.jpg) | **MicrosoftFabric** | [Building an AI-Ready Manufacturing Foundation with Trusted Data](https://www.youtube.com/watch?v=V96ZwVDar6w) |
+| ![PragmaticWorks](https://i.ytimg.com/vi/wIW6e2CXZaQ/default.jpg) | **PragmaticWorks** | [Modernize SQL: From On-Prem to High-Performance Azure](https://www.youtube.com/watch?v=wIW6e2CXZaQ) |
 | ![PragmaticWorks](https://i.ytimg.com/vi/xgjrMcsDBZ8/default.jpg) | **PragmaticWorks** | [Preview: Copilot Is Here. Is You Power Platform Ready?](https://www.youtube.com/watch?v=xgjrMcsDBZ8) |
 | ![PragmaticWorks](https://i.ytimg.com/vi/E4s97RxCfEc/default.jpg) | **PragmaticWorks** | [How to Use Environment Variables in Power Apps and Power Automate!](https://www.youtube.com/watch?v=E4s97RxCfEc) |
-| ![PragmaticWorks](https://i.ytimg.com/vi/98eP_ff4pks/default.jpg) | **PragmaticWorks** | [How to Set Up Python and Jupyter Notebook on Windows](https://www.youtube.com/watch?v=98eP_ff4pks) |
