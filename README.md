@@ -1,17 +1,17 @@
 # 📊 Fabric & Power BI Video Dashboard
-> **Last Sync Date:** 2026-12-14 11:57:36 UTC
+> **Last Sync Date:** 2026-12-15 17:56:00 UTC
 
 | Thumbnail | Channel | Video Title |
 | :--- | :--- | :--- |
+| ![SQLBI](https://i.ytimg.com/vi/yFAFrxcVgu0/default.jpg) | **SQLBI** | [Blank rows and missing keys in Direct Lake](https://www.youtube.com/watch?v=yFAFrxcVgu0) |
 | ![SQLBI](https://i.ytimg.com/vi/1o9JdulZTPo/default.jpg) | **SQLBI** | [Benchmark result: skills aren&#39;t needed; cost vs value explained](https://www.youtube.com/watch?v=1o9JdulZTPo) |
 | ![SQLBI](https://i.ytimg.com/vi/nrwfTx0PuNE/default.jpg) | **SQLBI** | [Four classroom courses for 2027, in just over a minute.](https://www.youtube.com/watch?v=nrwfTx0PuNE) |
-| ![SQLBI](https://i.ytimg.com/vi/QLpdO2wag00/default.jpg) | **SQLBI** | [LLMs writing DAX: structure, naming, and improvements](https://www.youtube.com/watch?v=QLpdO2wag00) |
+| ![GuyInACube](https://i.ytimg.com/vi/cpFDYr5E2hI/default.jpg) | **GuyInACube** | [I Watched Excel HAMMER a Power BI Semantic Model](https://www.youtube.com/watch?v=cpFDYr5E2hI) |
 | ![GuyInACube](https://i.ytimg.com/vi/FLrMRMGF8-0/default.jpg) | **GuyInACube** | [Power Query can now generate Excel dashboards directly from Dataflow Gen2 🤯 #powerquery #excel](https://www.youtube.com/watch?v=FLrMRMGF8-0) |
 | ![GuyInACube](https://i.ytimg.com/vi/XZJESCxNVTY/default.jpg) | **GuyInACube** | [Stop creating Excel tabs manually!](https://www.youtube.com/watch?v=XZJESCxNVTY) |
-| ![GuyInACube](https://i.ytimg.com/vi/dEbcdHKpfT4/default.jpg) | **GuyInACube** | [Inside Semantic Views in Fabric: Define Your Model Once, Use Everywhere](https://www.youtube.com/watch?v=dEbcdHKpfT4) |
+| ![MicrosoftFabric](https://i.ytimg.com/vi/nqy5TSwaiFs/default.jpg) | **MicrosoftFabric** | [Power BI Update - December 2026](https://www.youtube.com/watch?v=nqy5TSwaiFs) |
+| ![MicrosoftFabric](https://i.ytimg.com/vi/Jm2T-tPYWQw/default.jpg) | **MicrosoftFabric** | [Exploring Fabric App Data Experiences | Ep. 71 | Customer](https://www.youtube.com/watch?v=Jm2T-tPYWQw) |
 | ![MicrosoftFabric](https://i.ytimg.com/vi/MSE3ZaDkpQs/default.jpg) | **MicrosoftFabric** | [Forecasting Your Fabric Spend SMB | Ep. 70 | Principal Product Manager](https://www.youtube.com/watch?v=MSE3ZaDkpQs) |
-| ![MicrosoftFabric](https://i.ytimg.com/vi/GfhuQYHWoZo/default.jpg) | **MicrosoftFabric** | [Fabric Pricing Explained SMB | Ep. 69 | Principal Product Manager](https://www.youtube.com/watch?v=GfhuQYHWoZo) |
-| ![MicrosoftFabric](https://i.ytimg.com/vi/xLSEm3d6aAI/default.jpg) | **MicrosoftFabric** | [From Digital Engagement to Connected Customer Intelligence | Ep. 68 | Customer](https://www.youtube.com/watch?v=xLSEm3d6aAI) |
-| ![PragmaticWorks](https://i.ytimg.com/vi/PvqaoFpbgDY/default.jpg) | **PragmaticWorks** | [Two Developers, One PBIX: Somebody Loses Their Work 😬](https://www.youtube.com/watch?v=PvqaoFpbgDY) |
-| ![PragmaticWorks](https://i.ytimg.com/vi/RRyfR4ZDj9k/default.jpg) | **PragmaticWorks** | [Why Is Your Apply to Each So Slow? Turn This On ⚡](https://www.youtube.com/watch?v=RRyfR4ZDj9k) |
-| ![PragmaticWorks](https://i.ytimg.com/vi/isLucHYwYNQ/default.jpg) | **PragmaticWorks** | [Free Live Course: Copilot Is Here. Is Your Power Platform Ready?](https://www.youtube.com/watch?v=isLucHYwYNQ) |
+| ![PragmaticWorks](https://i.ytimg.com/vi/TKRG5oEYLwY/default.jpg) | **PragmaticWorks** | [What Is Databricks: The Lakehouse Explained in 7 Minutes](https://www.youtube.com/watch?v=TKRG5oEYLwY) |
+| ![PragmaticWorks](https://i.ytimg.com/vi/RE7dLI3Q398/default.jpg) | **PragmaticWorks** | [Pragmatic Works Christmas](https://www.youtube.com/watch?v=RE7dLI3Q398) |
+| ![PragmaticWorks](https://i.ytimg.com/vi/-FCuBNTiojE/default.jpg) | **PragmaticWorks** | [Row-Level Security in a Fabric Lakehouse, Set Once 🔒](https://www.youtube.com/watch?v=-FCuBNTiojE) |
