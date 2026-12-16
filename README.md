@@ -1,5 +1,5 @@
 # 📊 Fabric & Power BI Video Dashboard
-> **Last Sync Date:** 2026-12-15 17:56:00 UTC
+> **Last Sync Date:** 2026-12-16 10:47:45 UTC
 
 | Thumbnail | Channel | Video Title |
 | :--- | :--- | :--- |
