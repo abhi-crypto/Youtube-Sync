@@ -1,5 +1,5 @@
 # 📊 Fabric & Power BI Video Dashboard
-> **Last Sync Date:** 2026-12-17 04:15:59 UTC
+> **Last Sync Date:** 2026-12-18 03:36:51 UTC
 
 | Thumbnail | Channel | Video Title |
 | :--- | :--- | :--- |
@@ -9,9 +9,9 @@
 | ![GuyInACube](https://i.ytimg.com/vi/cpFDYr5E2hI/default.jpg) | **GuyInACube** | [I Watched Excel HAMMER a Power BI Semantic Model](https://www.youtube.com/watch?v=cpFDYr5E2hI) |
 | ![GuyInACube](https://i.ytimg.com/vi/FLrMRMGF8-0/default.jpg) | **GuyInACube** | [Power Query can now generate Excel dashboards directly from Dataflow Gen2 🤯 #powerquery #excel](https://www.youtube.com/watch?v=FLrMRMGF8-0) |
 | ![GuyInACube](https://i.ytimg.com/vi/XZJESCxNVTY/default.jpg) | **GuyInACube** | [Stop creating Excel tabs manually!](https://www.youtube.com/watch?v=XZJESCxNVTY) |
+| ![MicrosoftFabric](https://i.ytimg.com/vi/vdGEE2oaIGg/default.jpg) | **MicrosoftFabric** | [SQLCon TV: Shireesh Thota, CVP + Matt Aslett on building the new data platform](https://www.youtube.com/watch?v=vdGEE2oaIGg) |
 | ![MicrosoftFabric](https://i.ytimg.com/vi/nqy5TSwaiFs/default.jpg) | **MicrosoftFabric** | [Power BI Update - December 2026](https://www.youtube.com/watch?v=nqy5TSwaiFs) |
 | ![MicrosoftFabric](https://i.ytimg.com/vi/Jm2T-tPYWQw/default.jpg) | **MicrosoftFabric** | [Exploring Fabric App Data Experiences | Ep. 71 | Customer](https://www.youtube.com/watch?v=Jm2T-tPYWQw) |
-| ![MicrosoftFabric](https://i.ytimg.com/vi/MSE3ZaDkpQs/default.jpg) | **MicrosoftFabric** | [Forecasting Your Fabric Spend SMB | Ep. 70 | Principal Product Manager](https://www.youtube.com/watch?v=MSE3ZaDkpQs) |
-| ![PragmaticWorks](https://i.ytimg.com/vi/LtWW12mY6CM/default.jpg) | **PragmaticWorks** | [Azure Maps Stops at 30,000 Points. Here&#39;s What Changed 🗺️](https://www.youtube.com/watch?v=LtWW12mY6CM) |
-| ![PragmaticWorks](https://i.ytimg.com/vi/TKRG5oEYLwY/default.jpg) | **PragmaticWorks** | [What Is Databricks: The Lakehouse Explained in 7 Minutes](https://www.youtube.com/watch?v=TKRG5oEYLwY) |
-| ![PragmaticWorks](https://i.ytimg.com/vi/RE7dLI3Q398/default.jpg) | **PragmaticWorks** | [Pragmatic Works Christmas](https://www.youtube.com/watch?v=RE7dLI3Q398) |
+| ![PragmaticWorks](https://i.ytimg.com/vi/gm6uECPpLR8/default.jpg) | **PragmaticWorks** | [Table or Data Grid in Power Apps? Pick the Data Grid ✅](https://www.youtube.com/watch?v=gm6uECPpLR8) |
+| ![PragmaticWorks](https://i.ytimg.com/vi/yz6UgalHEn0/default.jpg) | **PragmaticWorks** | [Power Platform Solutions Explained: Managed vs Unmanaged](https://www.youtube.com/watch?v=yz6UgalHEn0) |
+| ![PragmaticWorks](https://i.ytimg.com/vi/hlNLU8oWDD4/default.jpg) | **PragmaticWorks** | [Free Live Course: Power Automate Beginner To Pro 2027](https://www.youtube.com/watch?v=hlNLU8oWDD4) |
