@@ -1,11 +1,11 @@
 # 📊 Fabric & Power BI Video Dashboard
-> **Last Sync Date:** 2026-12-21 03:35:52 UTC
+> **Last Sync Date:** 2026-12-22 05:08:45 UTC
 
 | Thumbnail | Channel | Video Title |
 | :--- | :--- | :--- |
+| ![SQLBI](https://i.ytimg.com/vi/QBUPyimPJuI/default.jpg) | **SQLBI** | [DAX Lib MCP: extract functions for safe DAX queries](https://www.youtube.com/watch?v=QBUPyimPJuI) |
 | ![SQLBI](https://i.ytimg.com/vi/fjzZqo04u5Y/default.jpg) | **SQLBI** | [Models now follow TDD and write tests by default](https://www.youtube.com/watch?v=fjzZqo04u5Y) |
 | ![SQLBI](https://i.ytimg.com/vi/g5jHnrrSQ74/default.jpg) | **SQLBI** | [Construction progress report from Revit data in Power BI](https://www.youtube.com/watch?v=g5jHnrrSQ74) |
-| ![SQLBI](https://i.ytimg.com/vi/yFAFrxcVgu0/default.jpg) | **SQLBI** | [Blank rows and missing keys in Direct Lake](https://www.youtube.com/watch?v=yFAFrxcVgu0) |
 | ![GuyInACube](https://i.ytimg.com/vi/XEivOfgjjiE/default.jpg) | **GuyInACube** | [Most Power Query users have never seen this. #PowerQuery #ExcelDashboar #DataflowGen2](https://www.youtube.com/watch?v=XEivOfgjjiE) |
 | ![GuyInACube](https://i.ytimg.com/vi/FLrMRMGF8-0/default.jpg) | **GuyInACube** | [Power Query can now generate Excel dashboards directly from Dataflow Gen2 🤯 #powerquery #excel](https://www.youtube.com/watch?v=FLrMRMGF8-0) |
 | ![GuyInACube](https://i.ytimg.com/vi/XZJESCxNVTY/default.jpg) | **GuyInACube** | [Stop creating Excel tabs manually!](https://www.youtube.com/watch?v=XZJESCxNVTY) |
