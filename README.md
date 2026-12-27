@@ -1,5 +1,5 @@
 # 📊 Fabric & Power BI Video Dashboard
-> **Last Sync Date:** 2026-12-26 04:10:32 UTC
+> **Last Sync Date:** 2026-12-27 03:52:20 UTC
 
 | Thumbnail | Channel | Video Title |
 | :--- | :--- | :--- |
@@ -8,7 +8,7 @@
 | ![SQLBI](https://i.ytimg.com/vi/g5jHnrrSQ74/default.jpg) | **SQLBI** | [Construction progress report from Revit data in Power BI](https://www.youtube.com/watch?v=g5jHnrrSQ74) |
 | ![GuyInACube](https://i.ytimg.com/vi/x5QN_5SomTM/default.jpg) | **GuyInACube** | [Microsoft Fabric Mirroring vs. SLOW SQL Queries](https://www.youtube.com/watch?v=x5QN_5SomTM) |
 | ![GuyInACube](https://i.ytimg.com/vi/XEivOfgjjiE/default.jpg) | **GuyInACube** | [Most Power Query users have never seen this. #PowerQuery #ExcelDashboar #DataflowGen2](https://www.youtube.com/watch?v=XEivOfgjjiE) |
-| ![GuyInACube](https://i.ytimg.com/vi/FLrMRMGF8-0/default.jpg) | **GuyInACube** | [Power Query can now generate Excel dashboards directly from Dataflow Gen2 🤯 #powerquery #excel](https://www.youtube.com/watch?v=FLrMRMGF8-0) |
+| ![GuyInACube](https://i.ytimg.com/vi/cpFDYr5E2hI/default.jpg) | **GuyInACube** | [I Watched Excel HAMMER a Power BI Semantic Model](https://www.youtube.com/watch?v=cpFDYr5E2hI) |
 | ![MicrosoftFabric](https://i.ytimg.com/vi/KDy9AJ37Elk/default.jpg) | **MicrosoftFabric** | [The Intelligence-Driven Enterprise: Turning Data into AI-Powered Decisions](https://www.youtube.com/watch?v=KDy9AJ37Elk) |
 | ![MicrosoftFabric](https://i.ytimg.com/vi/vdGEE2oaIGg/default.jpg) | **MicrosoftFabric** | [SQLCon TV: Shireesh Thota, CVP + Matt Aslett on building the new data platform](https://www.youtube.com/watch?v=vdGEE2oaIGg) |
 | ![MicrosoftFabric](https://i.ytimg.com/vi/nqy5TSwaiFs/default.jpg) | **MicrosoftFabric** | [Power BI Update - December 2026](https://www.youtube.com/watch?v=nqy5TSwaiFs) |
