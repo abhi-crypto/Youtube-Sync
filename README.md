@@ -1,5 +1,5 @@
 # 📊 Fabric & Power BI Video Dashboard
-> **Last Sync Date:** 2026-12-28 04:17:19 UTC
+> **Last Sync Date:** 2026-12-29 05:34:54 UTC
 
 | Thumbnail | Channel | Video Title |
 | :--- | :--- | :--- |
@@ -12,6 +12,6 @@
 | ![MicrosoftFabric](https://i.ytimg.com/vi/KDy9AJ37Elk/default.jpg) | **MicrosoftFabric** | [The Intelligence-Driven Enterprise: Turning Data into AI-Powered Decisions](https://www.youtube.com/watch?v=KDy9AJ37Elk) |
 | ![MicrosoftFabric](https://i.ytimg.com/vi/vdGEE2oaIGg/default.jpg) | **MicrosoftFabric** | [SQLCon TV: Shireesh Thota, CVP + Matt Aslett on building the new data platform](https://www.youtube.com/watch?v=vdGEE2oaIGg) |
 | ![MicrosoftFabric](https://i.ytimg.com/vi/nqy5TSwaiFs/default.jpg) | **MicrosoftFabric** | [Power BI Update - December 2026](https://www.youtube.com/watch?v=nqy5TSwaiFs) |
+| ![PragmaticWorks](https://i.ytimg.com/vi/sSTFNn4QE5w/default.jpg) | **PragmaticWorks** | [Copy an Entire Git Repo With Two Commands 🚀](https://www.youtube.com/watch?v=sSTFNn4QE5w) |
 | ![PragmaticWorks](https://i.ytimg.com/vi/rXkMJPc63MI/default.jpg) | **PragmaticWorks** | [How to Use the New Power BI List Slicer Dropdown](https://www.youtube.com/watch?v=rXkMJPc63MI) |
 | ![PragmaticWorks](https://i.ytimg.com/vi/BdZjeo8e-L4/default.jpg) | **PragmaticWorks** | [Stop Looping: Bulk Update Dataverse Records in One Request ⚡](https://www.youtube.com/watch?v=BdZjeo8e-L4) |
-| ![PragmaticWorks](https://i.ytimg.com/vi/gm6uECPpLR8/default.jpg) | **PragmaticWorks** | [Table or Data Grid in Power Apps? Pick the Data Grid ✅](https://www.youtube.com/watch?v=gm6uECPpLR8) |
