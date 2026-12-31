@@ -1,5 +1,5 @@
 # 📊 Fabric & Power BI Video Dashboard
-> **Last Sync Date:** 2026-12-30 04:35:18 UTC
+> **Last Sync Date:** 2026-12-31 04:42:06 UTC
 
 | Thumbnail | Channel | Video Title |
 | :--- | :--- | :--- |
@@ -12,6 +12,6 @@
 | ![MicrosoftFabric](https://i.ytimg.com/vi/l4NXmqxo7i8/default.jpg) | **MicrosoftFabric** | [Building AI-Powered Fabric Apps with Replit | Ep. 72 | Customer](https://www.youtube.com/watch?v=l4NXmqxo7i8) |
 | ![MicrosoftFabric](https://i.ytimg.com/vi/KDy9AJ37Elk/default.jpg) | **MicrosoftFabric** | [The Intelligence-Driven Enterprise: Turning Data into AI-Powered Decisions](https://www.youtube.com/watch?v=KDy9AJ37Elk) |
 | ![MicrosoftFabric](https://i.ytimg.com/vi/vdGEE2oaIGg/default.jpg) | **MicrosoftFabric** | [SQLCon TV: Shireesh Thota, CVP + Matt Aslett on building the new data platform](https://www.youtube.com/watch?v=vdGEE2oaIGg) |
+| ![PragmaticWorks](https://i.ytimg.com/vi/JyEeX2uNb0Q/default.jpg) | **PragmaticWorks** | [Using Fabric Ontology? The Old Experience Retires Jan 31, 2027 ⏰](https://www.youtube.com/watch?v=JyEeX2uNb0Q) |
+| ![PragmaticWorks](https://i.ytimg.com/vi/71YsKqvDEBc/default.jpg) | **PragmaticWorks** | [Preview: Power Automate Beginner To Pro 2027](https://www.youtube.com/watch?v=71YsKqvDEBc) |
 | ![PragmaticWorks](https://i.ytimg.com/vi/TwS05ReP4CU/default.jpg) | **PragmaticWorks** | [Our AI Chatbot Made Up Its Own Revenue Formula 🤖](https://www.youtube.com/watch?v=TwS05ReP4CU) |
-| ![PragmaticWorks](https://i.ytimg.com/vi/qR_0iWSQfQ8/default.jpg) | **PragmaticWorks** | [How to Create Your First Python Function in Jupyter](https://www.youtube.com/watch?v=qR_0iWSQfQ8) |
-| ![PragmaticWorks](https://i.ytimg.com/vi/sSTFNn4QE5w/default.jpg) | **PragmaticWorks** | [Copy an Entire Git Repo With Two Commands 🚀](https://www.youtube.com/watch?v=sSTFNn4QE5w) |
