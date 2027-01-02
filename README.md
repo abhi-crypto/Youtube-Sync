@@ -1,5 +1,5 @@
 # 📊 Fabric & Power BI Video Dashboard
-> **Last Sync Date:** 2027-01-01 04:57:19 UTC
+> **Last Sync Date:** 2027-01-02 04:29:45 UTC
 
 | Thumbnail | Channel | Video Title |
 | :--- | :--- | :--- |
@@ -12,6 +12,6 @@
 | ![MicrosoftFabric](https://i.ytimg.com/vi/l4NXmqxo7i8/default.jpg) | **MicrosoftFabric** | [Building AI-Powered Fabric Apps with Replit | Ep. 72 | Customer](https://www.youtube.com/watch?v=l4NXmqxo7i8) |
 | ![MicrosoftFabric](https://i.ytimg.com/vi/KDy9AJ37Elk/default.jpg) | **MicrosoftFabric** | [The Intelligence-Driven Enterprise: Turning Data into AI-Powered Decisions](https://www.youtube.com/watch?v=KDy9AJ37Elk) |
 | ![MicrosoftFabric](https://i.ytimg.com/vi/vdGEE2oaIGg/default.jpg) | **MicrosoftFabric** | [SQLCon TV: Shireesh Thota, CVP + Matt Aslett on building the new data platform](https://www.youtube.com/watch?v=vdGEE2oaIGg) |
+| ![PragmaticWorks](https://i.ytimg.com/vi/nrqM3xJLh_k/default.jpg) | **PragmaticWorks** | [Can Fabric AI Agents See All Your Data? 🔒](https://www.youtube.com/watch?v=nrqM3xJLh_k) |
 | ![PragmaticWorks](https://i.ytimg.com/vi/746gOHYqoZg/default.jpg) | **PragmaticWorks** | [Don&#39;t Build Your Semantic Model on Raw Data 🥇](https://www.youtube.com/watch?v=746gOHYqoZg) |
 | ![PragmaticWorks](https://i.ytimg.com/vi/oVjTph3zMK4/default.jpg) | **PragmaticWorks** | [OneLake Shortcuts: Connect Data to Fabric Without Copying It](https://www.youtube.com/watch?v=oVjTph3zMK4) |
-| ![PragmaticWorks](https://i.ytimg.com/vi/JyEeX2uNb0Q/default.jpg) | **PragmaticWorks** | [Using Fabric Ontology? The Old Experience Retires Jan 31, 2027 ⏰](https://www.youtube.com/watch?v=JyEeX2uNb0Q) |
